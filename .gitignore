@@ -1,0 +1,7 @@
+/circleci-tui
+/circleci-tui.exe
+/dist/
+node_modules/
+package-lock.json
+*.log
+.DS_Store
